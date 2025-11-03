@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>C2 Tool</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gradient-to-b from-slate-50 to-white text-gray-800 flex flex-col min-h-screen">
+
+    <!-- Navbar -->
+    <header class="bg-gradient-to-r from-sky-800 via-indigo-800 to-purple-800 text-white shadow">
+      <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center text-xl font-bold">
+            C2
+          </div>
+          <div>
+            <a href="#" class="font-semibold text-lg hover:opacity-90">C2</a>
+            <div class="text-xs text-white/70">Docs · Releases · Support</div>
+          </div>
+        </div>
+        <nav class="flex items-center gap-4">
+          <a href="#" class="px-3 py-2 rounded-md hover:bg-white/10">Home</a>
+          <a href="#" class="px-3 py-2 rounded-md hover:bg-white/10">Docs</a>
+          <a href="#" class="px-3 py-2 rounded-md hover:bg-white/10">Releases</a>
+          <a href="#" class="ml-3 inline-block bg-white text-indigo-700 px-4 py-2 rounded-md font-medium shadow">Download</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <main class="flex-grow">
+      <section class="bg-gradient-to-b from-white/70 to-transparent">
+        <div class="max-w-6xl mx-auto px-6 py-20 flex flex-col md:flex-row items-center gap-10">
+          <div class="flex-1">
+            <h1 class="text-5xl md:text-6xl font-extrabold leading-tight">
+              Our C2 — Powerful, Secure, & Developer Friendly
+            </h1>
+            <p class="mt-6 text-lg text-gray-600 max-w-2xl">
+              Build, deploy and manage your red-team tooling with confidence.
+              Official docs, signed releases, API access and examples to get you started fast.
+            </p>
+            <div class="mt-8 flex gap-4">
+              <a href="#" class="inline-block bg-indigo-700 text-white px-6 py-3 rounded-md font-medium shadow hover:opacity-95">Download</a>
+              <a href="#" class="inline-block border border-indigo-700 text-indigo-700 px-6 py-3 rounded-md font-medium hover:bg-indigo-50">Read the Docs</a>
+            </div>
+            <div class="mt-8 text-sm text-gray-500">
+              <span class="mr-4">Stable • v1.0.0</span>
+              <span>Signed releases • Checksums</span>
+            </div>
+          </div>
+          <div class="flex-1">
+            <div class="bg-gradient-to-tr from-slate-900 to-indigo-900 rounded-2xl p-6 text-white shadow-xl">
+              <h3 class="text-xl font-semibold mb-3">Quick Start</h3>
+              <pre class="bg-black/20 p-4 rounded text-sm overflow-x-auto">
+# Install ...
+
+# Run ...
+              </pre>
+              <p class="mt-4 text-sm text-gray-200">
+                Need more examples? Check the <a class="underline" href="#">documentation</a>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features -->
+      <section class="max-w-6xl mx-auto px-6 py-16">
+        <h2 class="text-3xl font-bold mb-8">Features</h2>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="p-6 border rounded-lg shadow-sm">
+            <h4 class="font-semibold mb-2">Versioned Docs</h4>
+            <p class="text-sm text-gray-600">Keep docs for v1, v2 and more with searchable content.</p>
+          </div>
+          <div class="p-6 border rounded-lg shadow-sm">
+            <h4 class="font-semibold mb-2">Signed Releases</h4>
+            <p class="text-sm text-gray-600">PGP-signed binaries and checksums for secure distribution.</p>
+          </div>
+          <div class="p-6 border rounded-lg shadow-sm">
+            <h4 class="font-semibold mb-2">API & License Server</h4>
+            <p class="text-sm text-gray-600">Fast license checks and developer-friendly API endpoints.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 mt-16">
+      <div class="max-w-6xl mx-auto px-6 py-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div>
+          <h4 class="text-white font-semibold mb-2">Our C2</h4>
+          <p class="text-sm text-gray-400">
+            Official documentation and download portal for our C2.
+          </p>
+        </div>
+        <div>
+          <h5 class="text-white font-medium mb-2">Quick Links</h5>
+          <ul class="text-sm space-y-1">
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">Releases</a></li>
+            <li><a href="#">Support</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="text-white font-medium mb-2">Contact</h5>
+          <p class="text-sm text-gray-400">support@adel.example</p>
+          <p class="text-sm text-gray-400 mt-2">© 2025 Our C2</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
